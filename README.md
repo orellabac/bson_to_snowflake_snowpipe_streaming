@@ -40,7 +40,7 @@
 The `setup.sh` script creates a virtual environment, installs dependencies, and generates an RSA key pair.
 
 ```bash
-cd snowpipe_streaming_bson/
+cd <code_folder>/
 chmod +x setup.sh
 ./setup.sh
 ```
